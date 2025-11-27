@@ -23,7 +23,7 @@ const AddTransactionFAB = ({ focused }: Props) => {
     <Pressable onPress={handlePress}>
       <View style={styles.container}>
         <AntDesign
-          name={`${focused ? "closecircle" : "pluscircle"}`}
+          name={`${focused ? "close-circle" : "plus-circle"}`}
           color={`${focused ? "tomato" : colors.primary}`}
           size={60}
         />
